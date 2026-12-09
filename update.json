@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "channel": "beta",
+  "version": "0.7.0",
+  "date": "2026-12-09",
+  "notes": {
+    "uk": "Додано\n- Оновлення: під час запуску (і раз на добу) програма шукає новішу версію в публічному репозиторії оновлень, гілка `stable` або `beta`, і пропонує оновитися. Вірить лише маніфесту, підписаному вбудованим ключем Ed25519; установник запускається лише коли розмір і SHA-256 збігаються з підписаним маніфестом і людина підтвердила. Перевірку можна вимкнути (меню «Оновлення програми…», файл політики або `KML_UPDATE_CHECK=off`).\n- `scripts/update-keys.js` і `scripts/make-update-manifest.js` для розробника: пара ключів поза проєктом, підписаний маніфест випуску.\n\nМережа\n- Це єдиний свідомий виняток із правила «жодних зʼєднань в автономному режимі»: `raw.githubusercontent.com` (перевірка), `github.com` і `*.githubusercontent.com` (завантаження після згоди людини). Нічого про користувача не передається.",
+    "en": "Added\n- Updates: at start (and once a day) the program looks for a newer version in a public updates repository, branch `stable` or `beta`, and offers to update. Only a manifest signed with a built-in Ed25519 key is believed; an installer is run only after its size and SHA-256 match the signed manifest and the person confirms. Checking can be switched off (menu “Program updates…”, a policy file, or `KML_UPDATE_CHECK=off`).\n- `scripts/update-keys.js` and `scripts/make-update-manifest.js` for the developer: key pair outside the project, signed manifest of a release.\n\nNetwork\n- This is the one deliberate exception to “no connections in standalone mode”: `raw.githubusercontent.com` (checking), `github.com` and `*.githubusercontent.com` (download after the person agrees). Nothing about the user is sent."
+  },
+  "files": {
+    "program": {
+      "name": "kmlengine.exe",
+      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v0.7.0/kmlengine.exe",
+      "sha256": "090c14dff0f80b1fae8e2f971138a3bc655c824ef5113fa5c4330c8456a020b3",
+      "size": 380855255
+    },
+    "server": {
+      "name": "kmlengine_server.exe",
+      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v0.7.0/kmlengine_server.exe",
+      "sha256": "fbb31a8c0a4dbb722bdfbc6193bc1fa28cb9ccade5bfefe609b627a3c25d4c88",
+      "size": 1785639
+    }
+  }
+}
