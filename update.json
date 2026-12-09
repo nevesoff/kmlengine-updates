@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "channel": "beta",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "date": "2026-12-09",
   "notes": {
-    "uk": "Додано\n- У звіті про якість даних є кнопка «Показати без виправлень»: дані лишаються такими, як у файлі.\n\nЗмінено\n- Під кнопкою виправлення звіт повідомляє, що виправлення в автоматичному режимі знаходиться у бета-тестуванні та не гарантує правильного виправлення.",
-    "en": "Added\n- The data quality report has a button “Show without fixes”: the data stay exactly as in the file.\n\nChanged\n- Under the fix button the report says that automatic fixing is in beta testing and does not guarantee a correct fix."
+    "uk": "Виправлено\n- Встановлення оновлення нічого не робило: допоміжний скрипт запускався як «відокремлений» процес, а PowerShell у такому режимі в Windows свій скрипт не виконує. Тепер він запускається звичайно. Програми версій до 1.0.3 цю ваду ще мають: поставте 1.0.3 один раз вручну (завантажений установник лежить у теці `updates` даних програми), далі оновлення працюватимуть із вікна.",
+    "en": "Fixed\n- Installing an update did nothing: the helper script was started as a “detached” process, and on Windows such a PowerShell never ran its script. It is started normally now. Programs of versions before 1.0.3 still have the fault: install 1.0.3 once by hand (the downloaded installer is in the `updates` folder of the program data), later updates will run from the window."
   },
   "files": {
     "program": {
       "name": "kmlengine.exe",
-      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v1.0.2/kmlengine.exe",
-      "sha256": "60c4444e42232d1a5a8e83d3a0ea11b059696d8e1a56dfa61709c25b67ad4071",
-      "size": 381073638
+      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v1.0.3/kmlengine.exe",
+      "sha256": "84f8a2a9703d3a4ec9e8ca818c6b801fa63f4d69e0f0a762f68e688cec385403",
+      "size": 381101738
     },
     "server": {
       "name": "kmlengine_server.exe",
-      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v1.0.2/kmlengine_server.exe",
-      "sha256": "fd66ddabc0f83c3c1e84b9766a5ad7febe3e5aebd356a80c89a8ae720d261319",
-      "size": 1786447
+      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v1.0.3/kmlengine_server.exe",
+      "sha256": "babac11a2e21f1299cb3b489813a26f7b51bb9d502365cd54f97de04fbd2ad42",
+      "size": 1787100
     }
   }
 }
