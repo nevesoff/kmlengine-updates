@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "channel": "beta",
-  "version": "1.0.3",
+  "version": "1.1.0",
   "date": "2026-12-09",
   "notes": {
-    "uk": "Виправлено\n- Встановлення оновлення нічого не робило: допоміжний скрипт запускався як «відокремлений» процес, а PowerShell у такому режимі в Windows свій скрипт не виконує. Тепер він запускається звичайно. Програми версій до 1.0.3 цю ваду ще мають: поставте 1.0.3 один раз вручну (завантажений установник лежить у теці `updates` даних програми), далі оновлення працюватимуть із вікна.",
-    "en": "Fixed\n- Installing an update did nothing: the helper script was started as a “detached” process, and on Windows such a PowerShell never ran its script. It is started normally now. Programs of versions before 1.0.3 still have the fault: install 1.0.3 once by hand (the downloaded installer is in the `updates` folder of the program data), later updates will run from the window."
+    "uk": "Додано\n- Блокування шару (як у Figma): значок замка в рядку шару або права кнопка миші на шарі → «Заблокувати» / «Зняти блокування». Заблокований шар виглядає як завжди, але по ньому не можна клікати, його об’єкти не вибираються, не позначаються галочками й не змінюються, і до нього нічого не додається.\n- Шари-підкладки: права кнопка миші на шарі → «Позначити як підкладку». Шар стає частиною карти: блідий (прозорість — у налаштуваннях шару), лежить під усім іншим, без кліків і без даних про нього; його об’єкти не потрапляють у список і в групові дії. Вмикається й вимикається прапорцем шару; мітка знімається там само.\n- «Редагувати лише цей шар»: середовище, де на карті й у списку лише цей шар і змінювати можна лише його; підкладка в ньому виглядає як звичайний шар. «Вийти з редагування» повертає все назад.\n- Права кнопка миші на шарі відкриває коротке меню (блокування, мітка підкладки, увімкнути/вимкнути, редагувати лише цей шар, зберегти у файл, налаштування). Повний перелік дій — у «Налаштування шару…».\n- Мітки «заблокований», «підкладка» та прозорість підкладки зберігаються в проєкті й передаються через сервер та пакети обміну; у KML та інші файли для завантаження вони не потрапляють.\n- Стаття бази знань «Блокування шару і шар-підкладка», розділ в інструкції користувача.",
+    "en": "Added\n- Locking a layer (like in Figma): the lock icon in the layer row, or right-click the layer → “Lock” / “Unlock”. A locked layer looks as usual, but it cannot be clicked, its objects cannot be selected, ticked or changed, and nothing is added to it.\n- Underlay layers: right-click the layer → “Mark as an underlay”. The layer becomes a part of the map: faint (the opacity is set in the layer settings), lying under everything else, with no clicks and no information about it; its objects are not listed and do not take part in group actions. Switched on and off with the layer checkbox; the mark is taken off the same way.\n- “Edit only this layer”: an environment where only this layer is on the map and in the list, and only it can be changed; an underlay looks like an ordinary layer there. “Leave editing” returns everything.\n- Right-clicking a layer opens a short menu (lock, underlay mark, switch on/off, edit only this layer, save to a file, settings). The full list of actions is under “Layer settings…”.\n- The marks `locked`, `underlay` and the underlay opacity are saved in the project and go through the server and exchange packs; they are not written to KML and other downloaded files.\n- Knowledge base article “Locked layers and underlay layers”, user guide section."
   },
   "files": {
     "program": {
       "name": "kmlengine.exe",
-      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v1.0.3/kmlengine.exe",
-      "sha256": "84f8a2a9703d3a4ec9e8ca818c6b801fa63f4d69e0f0a762f68e688cec385403",
-      "size": 381101738
+      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v1.1.0/kmlengine.exe",
+      "sha256": "7b67bc29fc316a957a6cc276b678c68c94feec098c9ae6d7486ee9e504e313b4",
+      "size": 381094892
     },
     "server": {
       "name": "kmlengine_server.exe",
-      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v1.0.3/kmlengine_server.exe",
-      "sha256": "babac11a2e21f1299cb3b489813a26f7b51bb9d502365cd54f97de04fbd2ad42",
-      "size": 1787100
+      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v1.1.0/kmlengine_server.exe",
+      "sha256": "077ecd35b39a12ef0992495b67dccfb7eb15a6068b3e969f39cf80e1c172616d",
+      "size": 1786800
     }
   }
 }
