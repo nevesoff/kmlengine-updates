@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "channel": "beta",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "date": "2026-12-09",
   "notes": {
-    "uk": "- Пошук за полями: запити на кшталт «статус = У роботі і площа > 5 га» зі збереженням під назвою.\n- Зміна одного поля в усіх позначених об’єктах із попереднім переглядом.\n- Збережені види: шари, фільтри, запит, підкладка, масштаб і положення карти однією кнопкою.\n- Звіт про якість даних для відкритих файлів із кнопкою «Виправити все безпечне».\n- Показники: підсумки по шарах, за статусами й за полем, динаміка змін статусів.\n- Фото до об’єкта: зберігаються в проєкті й їдуть у пакетах обміну.\n- Друк і PDF карти: аркуш із заголовком, масштабом, легендою та підписами.\n- База знань і навчання замість «Як користуватися»: розділи, статті до кожної функції українською й англійською, пошук, знімки вікон і навчальні шари.\n\nДодано\n- Журнал змін усередині програми (Налаштування → «Журнал змін…», також у меню «Довідка») і вікно «Що нового у версії X», яке показується один раз після оновлення.\n- Шари: об’єкти можна позначати галочками (Shift — діапазон; «Позначити всі об’єкти шару/групи»). Панель над списком показує, скільки позначено, і дає дії для всіх одразу: показати на карті, показати лише ці, сховати, статус, зберегти у файл, перенести чи скопіювати в новий шар, видалити, позначити всі знайдені.\n- Шари: фільтри (тип, видимість, статус) і сортування (назва, розмір, тип) об’єктів в обох виглядах. Змінюється лише вигляд списку.\n- Кнопка «Побудувати за списком координат» і, останньою, кнопка «Усі інструменти з описом» на лівій панелі інструментів.\n\nЗмінено\n- Меню «Інструменти» має вкладені меню (групи інструментів), тому стало набагато коротшим.\n- Подвійне клацання на об’єкті в списку веде до нього на карті; одне клацання лише вибирає об’єкт (на сенсорному екрані дотик, як і раніше, робить обидва).\n- Права кнопка миші на шарі чи групі відкриває те саме меню, що й кнопка «⋮».\n- Вікно оновлення більше не повторює текст про зʼєднання (він лишається в документації).",
-    "en": "- Search by fields: queries like “status = У роботі and area > 5 ha” with saved named queries.\n- Changing one field of all ticked objects, with a preview.\n- Saved views: layers, filters, query, background, zoom and position in one button.\n- Data quality report for opened files with “Fix everything safe”.\n- Indicators: totals by layers, by status and by a field, dynamics of status changes.\n- Photos of an object, kept in the project and carried by exchange packages.\n- Print and PDF of the map: a sheet with title, scale, legend and labels.\n- Knowledge base and training replaces “How to use”: sections, articles for every function in Ukrainian and English, search, window pictures and training layers.\n\nAdded\n- Changelog inside the program (Settings → “Changelog…”, also in the Help menu), and a window “What is new in version X” shown once after an update.\n- Layers: objects can be ticked with checkboxes (Shift ticks a range; “Tick every object of the layer/group”). A bar over the list shows what is ticked and offers actions for all of them at once: show on the map, show only these, hide, status, save to a file, move or copy to a new layer, delete, tick everything found.\n- Layers: filters (type, visibility, status) and sorting (name, size, type) of objects, in both views. Only the look of the list changes.\n- A button “Draw from a list of coordinates” and, last, a button “All tools with descriptions” on the left toolbar.\n\nChanged\n- The “Tools” menu has submenus (groups of tools), so it is much shorter.\n- A double click on an object in the list leads to it on the map; a single click only selects it (on a touch screen a tap still does both).\n- The right mouse button on a layer or a group opens the same menu as the “⋮” button.\n- The update window no longer repeats the text about the connection (it stays in the documentation)."
+    "uk": "Додано\n- У звіті про якість даних є кнопка «Показати без виправлень»: дані лишаються такими, як у файлі.\n\nЗмінено\n- Під кнопкою виправлення звіт повідомляє, що виправлення в автоматичному режимі знаходиться у бета-тестуванні та не гарантує правильного виправлення.",
+    "en": "Added\n- The data quality report has a button “Show without fixes”: the data stay exactly as in the file.\n\nChanged\n- Under the fix button the report says that automatic fixing is in beta testing and does not guarantee a correct fix."
   },
   "files": {
     "program": {
       "name": "kmlengine.exe",
-      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v1.0.0/kmlengine.exe",
-      "sha256": "ed15150daf7bcf8ed1c09b2c025c32802a80935d440806f4b27b92dd17d63b42",
-      "size": 380963738
+      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v1.0.2/kmlengine.exe",
+      "sha256": "60c4444e42232d1a5a8e83d3a0ea11b059696d8e1a56dfa61709c25b67ad4071",
+      "size": 381073638
     },
     "server": {
       "name": "kmlengine_server.exe",
-      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v1.0.0/kmlengine_server.exe",
-      "sha256": "2d444a4ce928fdd409f6d849b728eae43499cbf441a5a8a3dabdfaa260d80df6",
-      "size": 1786615
+      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v1.0.2/kmlengine_server.exe",
+      "sha256": "fd66ddabc0f83c3c1e84b9766a5ad7febe3e5aebd356a80c89a8ae720d261319",
+      "size": 1786447
     }
   }
 }
