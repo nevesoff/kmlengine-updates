@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "channel": "beta",
-  "version": "1.1.0",
-  "date": "2026-12-09",
+  "version": "1.2.0",
+  "date": "2026-12-14",
   "notes": {
-    "uk": "Додано\n- Блокування шару (як у Figma): значок замка в рядку шару або права кнопка миші на шарі → «Заблокувати» / «Зняти блокування». Заблокований шар виглядає як завжди, але по ньому не можна клікати, його об’єкти не вибираються, не позначаються галочками й не змінюються, і до нього нічого не додається.\n- Шари-підкладки: права кнопка миші на шарі → «Позначити як підкладку». Шар стає частиною карти: блідий (прозорість — у налаштуваннях шару), лежить під усім іншим, без кліків і без даних про нього; його об’єкти не потрапляють у список і в групові дії. Вмикається й вимикається прапорцем шару; мітка знімається там само.\n- «Редагувати лише цей шар»: середовище, де на карті й у списку лише цей шар і змінювати можна лише його; підкладка в ньому виглядає як звичайний шар. «Вийти з редагування» повертає все назад.\n- Права кнопка миші на шарі відкриває коротке меню (блокування, мітка підкладки, увімкнути/вимкнути, редагувати лише цей шар, зберегти у файл, налаштування). Повний перелік дій — у «Налаштування шару…».\n- Мітки «заблокований», «підкладка» та прозорість підкладки зберігаються в проєкті й передаються через сервер та пакети обміну; у KML та інші файли для завантаження вони не потрапляють.\n- Стаття бази знань «Блокування шару і шар-підкладка», розділ в інструкції користувача.",
-    "en": "Added\n- Locking a layer (like in Figma): the lock icon in the layer row, or right-click the layer → “Lock” / “Unlock”. A locked layer looks as usual, but it cannot be clicked, its objects cannot be selected, ticked or changed, and nothing is added to it.\n- Underlay layers: right-click the layer → “Mark as an underlay”. The layer becomes a part of the map: faint (the opacity is set in the layer settings), lying under everything else, with no clicks and no information about it; its objects are not listed and do not take part in group actions. Switched on and off with the layer checkbox; the mark is taken off the same way.\n- “Edit only this layer”: an environment where only this layer is on the map and in the list, and only it can be changed; an underlay looks like an ordinary layer there. “Leave editing” returns everything.\n- Right-clicking a layer opens a short menu (lock, underlay mark, switch on/off, edit only this layer, save to a file, settings). The full list of actions is under “Layer settings…”.\n- The marks `locked`, `underlay` and the underlay opacity are saved in the project and go through the server and exchange packs; they are not written to KML and other downloaded files.\n- Knowledge base article “Locked layers and underlay layers”, user guide section."
+    "uk": "Додано\n- «Звіти ОПМД» («Файл → Звіти ОПМД…», лише в самостійному режимі): реєстр організацій і власний шаблон Excel для кожної; імпорт тижневих звітів перетягуванням із перевірками, виправленням значень і готовим текстом листа організації.\n- Підсумки з початку робіт: початкові значення, ручна зміна підсумку з коментарем.\n- Уточнення населених пунктів за назвами з офлайн-карти та межами громад.\n- Зведений звіт «Довідка по ОПМД» в Excel і рядок для дашборду; перемикач, чи враховувати в «Разом» організації без звіту.\n- Акти звірки за вибраний період, окремий файл Excel для кожної організації.\n- Резервна копія після кожної зміни модуля (14 днів, 20 найновіших — завжди), друга тека для копій, відновлення з вікна.\n- Інструкція користувача, порядок відновлення та статті бази знань про модуль.\n- «Звіти ОПМД» → «Підсумки»: порівняння тижневих цифр з попереднім тижнем.\n- Відкриття файлів із Провідника: встановлена програма пропонується Windows для файлів `.kml`, `.kmz` і `.geojson`; подвійний клік відкриває файл у програмі (якщо вона вже запущена — у тому самому вікні, новими шарами). Програму, яка вже відкриває ці файли, установник не замінює.\n\nЗмінено\n- Розділи, яким не потрібна карта, відкриваються сторінками на все вікно (з кнопкою «До карти») замість вікон поверх карти.",
+    "en": "Added\n- “ОПМД reports” (“File → ОПМД reports…”, standalone mode only): a registry of organisations and an Excel template of its own for each; weekly reports imported by dropping the files, with checks, corrections and a ready letter to the organisation.\n- Totals since the start of work: start values, changing a total by hand with a comment.\n- Settlements placed by the names of the offline map and the boundaries of hromadas.\n- The summary report “Довідка по ОПМД” in Excel and a line for the dashboard; a switch for counting organisations without a report in “Разом”.\n- Reconciliation acts for a chosen period, a separate Excel file for every organisation.\n- A backup copy after every change of the module (14 days, the 20 newest always), a second folder for copies, restoring from the window.\n- User guide section, recovery steps and knowledge base articles about the module.\n- “ОПМД reports” → “Totals”: the weekly figures compared with the week before.\n- Opening files from Explorer: Windows offers the installed program for `.kml`, `.kmz` and `.geojson` files; a double click opens the file in the program (when it is already running, in the same window, as new layers). A program that already opens these files is not replaced by the installer.\n\nChanged\n- Sections that do not need the map open as pages over the whole window (with a “To the map” button) instead of windows over the map."
   },
   "files": {
     "program": {
       "name": "kmlengine.exe",
-      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v1.1.0/kmlengine.exe",
-      "sha256": "7b67bc29fc316a957a6cc276b678c68c94feec098c9ae6d7486ee9e504e313b4",
-      "size": 381094892
+      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v1.2.0/kmlengine.exe",
+      "sha256": "7b48f07a099b694822ee508749b6d22cd74be0acd9679a286c9cb201ac181130",
+      "size": 381205431
     },
     "server": {
       "name": "kmlengine_server.exe",
-      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v1.1.0/kmlengine_server.exe",
-      "sha256": "077ecd35b39a12ef0992495b67dccfb7eb15a6068b3e969f39cf80e1c172616d",
-      "size": 1786800
+      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v1.2.0/kmlengine_server.exe",
+      "sha256": "8e4d5ab41819df2ea3a6023002a643e5d49427ca861fe2a8d8593efb9f15a897",
+      "size": 1785740
     }
   }
 }
