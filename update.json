@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "channel": "beta",
-  "version": "1.2.0",
-  "date": "2026-12-14",
+  "version": "1.2.5",
+  "date": "2026-12-17",
   "notes": {
-    "uk": "Додано\n- «Звіти ОПМД» («Файл → Звіти ОПМД…», лише в самостійному режимі): реєстр організацій і власний шаблон Excel для кожної; імпорт тижневих звітів перетягуванням із перевірками, виправленням значень і готовим текстом листа організації.\n- Підсумки з початку робіт: початкові значення, ручна зміна підсумку з коментарем.\n- Уточнення населених пунктів за назвами з офлайн-карти та межами громад.\n- Зведений звіт «Довідка по ОПМД» в Excel і рядок для дашборду; перемикач, чи враховувати в «Разом» організації без звіту.\n- Акти звірки за вибраний період, окремий файл Excel для кожної організації.\n- Резервна копія після кожної зміни модуля (14 днів, 20 найновіших — завжди), друга тека для копій, відновлення з вікна.\n- Інструкція користувача, порядок відновлення та статті бази знань про модуль.\n- «Звіти ОПМД» → «Підсумки»: порівняння тижневих цифр з попереднім тижнем.\n- Відкриття файлів із Провідника: встановлена програма пропонується Windows для файлів `.kml`, `.kmz` і `.geojson`; подвійний клік відкриває файл у програмі (якщо вона вже запущена — у тому самому вікні, новими шарами). Програму, яка вже відкриває ці файли, установник не замінює.\n\nЗмінено\n- Розділи, яким не потрібна карта, відкриваються сторінками на все вікно (з кнопкою «До карти») замість вікон поверх карти.",
-    "en": "Added\n- “ОПМД reports” (“File → ОПМД reports…”, standalone mode only): a registry of organisations and an Excel template of its own for each; weekly reports imported by dropping the files, with checks, corrections and a ready letter to the organisation.\n- Totals since the start of work: start values, changing a total by hand with a comment.\n- Settlements placed by the names of the offline map and the boundaries of hromadas.\n- The summary report “Довідка по ОПМД” in Excel and a line for the dashboard; a switch for counting organisations without a report in “Разом”.\n- Reconciliation acts for a chosen period, a separate Excel file for every organisation.\n- A backup copy after every change of the module (14 days, the 20 newest always), a second folder for copies, restoring from the window.\n- User guide section, recovery steps and knowledge base articles about the module.\n- “ОПМД reports” → “Totals”: the weekly figures compared with the week before.\n- Opening files from Explorer: Windows offers the installed program for `.kml`, `.kmz` and `.geojson` files; a double click opens the file in the program (when it is already running, in the same window, as new layers). A program that already opens these files is not replaced by the installer.\n\nChanged\n- Sections that do not need the map open as pages over the whole window (with a “To the map” button) instead of windows over the map."
+    "uk": "Додано\n- Вибір кількох шарів (Ctrl + клік, Shift + клік) і дії з ними разом; об’єднання шарів; видалення шарів клавішею Delete з підтвердженням.\n- Порядок шарів перетягуванням, перейменування шару подвійним кліком, теки шарів.\n- Розділення шару за значеннями поля; показ лише вибраних шарів із поверненням «як було».\n- Площа, довжина та кількість об’єктів по шарах; прозорість будь-якого шару.\n- Пошук дублікатів між шарами; файл і час, з якого відкрито шар; оновлення шару з нового файлу з попереднім показом змін.\n- «Звіти ОПМД» → «Організації»: галочки «Відпустка» та «Не працювали» з датами. За ці тижні звіту не чекають; так само написано у зведеному звіті та акті звірки.\n\nЗмінено\n- «Звіти ОПМД»: у зведений звіт входить кожен надісланий звіт, також із помилками або зауваженнями, — з тими даними, які в ньому є. «Звіт не надано» пишеться лише організації, яка не надіслала нічого.\n- «Звіти ОПМД»: незаповнений шаблон не вважається звітом — організація лишається «Не надіслано», а не отримує «Помилки». Звітом є файл, де є хоч якісь дані.\n\nВиправлено\n- «Звіти ОПМД» → «Організації»: введені під час редагування значення зникали після будь-якої іншої дії на сторінці, і зберігалися старі дані. Форма редагування тепер також відкривається на видноті.",
+    "en": "Added\n- Choosing several layers (Ctrl + click, Shift + click) and acting on them together; merging layers; deleting layers with the Delete key after a confirmation.\n- Layer order by dragging, renaming a layer by double click, folders of layers.\n- Splitting a layer by the values of a field; showing only the chosen layers and going back to how it was.\n- Area, length and object counts per layer; opacity of any layer.\n- Finding duplicates between layers; the file and time a layer was opened from; updating a layer from a new file, with the changes shown first.\n- “ОПМД reports” → “Organisations”: the checkboxes “On leave” and “Did not work” with dates. No report is expected for those weeks; the summary report and the reconciliation act say so.\n\nChanged\n- “ОПМД reports”: the summary report holds every report that was sent, also one with errors or remarks, with the figures it has. “Звіт не надано” is written only for an organisation that sent nothing.\n- “ОПМД reports”: a template with nothing filled in is not a report. The organisation stays “Not sent” instead of getting “Errors”; a file with any data at all is a report.\n\nFixed\n- “ОПМД reports” → “Organisations”: values typed while editing were lost after any other action on the page, and the old data was saved. The edit form also opens in view now."
   },
   "files": {
     "program": {
       "name": "kmlengine.exe",
-      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v1.2.0/kmlengine.exe",
-      "sha256": "7b48f07a099b694822ee508749b6d22cd74be0acd9679a286c9cb201ac181130",
-      "size": 381205431
+      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v1.2.5/kmlengine.exe",
+      "sha256": "bd7d437d1ea56b96a14f5eb1ad1f8e516370b0ce531ca662d68eb8188d576ffa",
+      "size": 381158682
     },
     "server": {
       "name": "kmlengine_server.exe",
-      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v1.2.0/kmlengine_server.exe",
-      "sha256": "8e4d5ab41819df2ea3a6023002a643e5d49427ca861fe2a8d8593efb9f15a897",
-      "size": 1785740
+      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v1.2.5/kmlengine_server.exe",
+      "sha256": "e385b2e88bc27794742fac5ec69c2c85f93e1a35b6253915b09307b81f5b50b8",
+      "size": 1786708
     }
   }
 }
