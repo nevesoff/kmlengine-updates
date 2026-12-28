@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "channel": "beta",
-  "version": "1.2.5",
-  "date": "2026-12-17",
+  "version": "1.2.6",
+  "date": "2026-12-28",
   "notes": {
-    "uk": "Додано\n- Вибір кількох шарів (Ctrl + клік, Shift + клік) і дії з ними разом; об’єднання шарів; видалення шарів клавішею Delete з підтвердженням.\n- Порядок шарів перетягуванням, перейменування шару подвійним кліком, теки шарів.\n- Розділення шару за значеннями поля; показ лише вибраних шарів із поверненням «як було».\n- Площа, довжина та кількість об’єктів по шарах; прозорість будь-якого шару.\n- Пошук дублікатів між шарами; файл і час, з якого відкрито шар; оновлення шару з нового файлу з попереднім показом змін.\n- «Звіти ОПМД» → «Організації»: галочки «Відпустка» та «Не працювали» з датами. За ці тижні звіту не чекають; так само написано у зведеному звіті та акті звірки.\n\nЗмінено\n- «Звіти ОПМД»: у зведений звіт входить кожен надісланий звіт, також із помилками або зауваженнями, — з тими даними, які в ньому є. «Звіт не надано» пишеться лише організації, яка не надіслала нічого.\n- «Звіти ОПМД»: незаповнений шаблон не вважається звітом — організація лишається «Не надіслано», а не отримує «Помилки». Звітом є файл, де є хоч якісь дані.\n\nВиправлено\n- «Звіти ОПМД» → «Організації»: введені під час редагування значення зникали після будь-якої іншої дії на сторінці, і зберігалися старі дані. Форма редагування тепер також відкривається на видноті.",
-    "en": "Added\n- Choosing several layers (Ctrl + click, Shift + click) and acting on them together; merging layers; deleting layers with the Delete key after a confirmation.\n- Layer order by dragging, renaming a layer by double click, folders of layers.\n- Splitting a layer by the values of a field; showing only the chosen layers and going back to how it was.\n- Area, length and object counts per layer; opacity of any layer.\n- Finding duplicates between layers; the file and time a layer was opened from; updating a layer from a new file, with the changes shown first.\n- “ОПМД reports” → “Organisations”: the checkboxes “On leave” and “Did not work” with dates. No report is expected for those weeks; the summary report and the reconciliation act say so.\n\nChanged\n- “ОПМД reports”: the summary report holds every report that was sent, also one with errors or remarks, with the figures it has. “Звіт не надано” is written only for an organisation that sent nothing.\n- “ОПМД reports”: a template with nothing filled in is not a report. The organisation stays “Not sent” instead of getting “Errors”; a file with any data at all is a report.\n\nFixed\n- “ОПМД reports” → “Organisations”: values typed while editing were lost after any other action on the page, and the old data was saved. The edit form also opens in view now."
+    "uk": "Додано\n- «Файл → Перенесення на інший комп’ютер…» (лише в самостійному режимі): дані зберігаються у файл і завантажуються з нього на іншому комп’ютері, без мережі. Усі розділи або обрані; карти — окремим файлом за бажанням. Перед заміною теперішні дані зберігаються, і їх можна повернути. Карти з файлу можна взяти й на першому запуску, якщо немає інтернету.",
+    "en": "Added\n- “File → Move to another computer…” (standalone mode only): the data is saved to a file and loaded from it on another computer, without a network. All sections or chosen ones; the maps in a file of their own if wanted. The present data is saved before it is replaced and can be brought back. The maps can also be taken from a file at the first run when there is no internet."
   },
   "files": {
     "program": {
       "name": "kmlengine.exe",
-      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v1.2.5/kmlengine.exe",
-      "sha256": "bd7d437d1ea56b96a14f5eb1ad1f8e516370b0ce531ca662d68eb8188d576ffa",
-      "size": 381158682
+      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v1.2.6/kmlengine.exe",
+      "sha256": "32668fd636a258144287d6f40f88109d0d3f5fd80087d32c86aa9057050b443a",
+      "size": 381144362
     },
     "server": {
       "name": "kmlengine_server.exe",
-      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v1.2.5/kmlengine_server.exe",
-      "sha256": "e385b2e88bc27794742fac5ec69c2c85f93e1a35b6253915b09307b81f5b50b8",
-      "size": 1786708
+      "url": "https://github.com/nevesoff/kmlengine-updates/releases/download/v1.2.6/kmlengine_server.exe",
+      "sha256": "643f009fcf38939d703bca215c609f68cb35eb1651495953e95da8ccb5d6f3cc",
+      "size": 1786312
     }
   }
 }
